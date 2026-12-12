@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ODirHunt
+GenericName=Web Inventory Crawler & Recon Suite
+Comment=Web Inventory Crawler — endpoints, JS hunt, secrets, param mining & SSRF guard
+Exec=ODirHunt
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=ODirHunt;owlsec;crawler;recon;web;
+StartupNotify=true
