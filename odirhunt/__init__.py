@@ -7,7 +7,7 @@
 # with live stats and JSONL / CSV / TXT / JSON / HTML exports.
 # Standard library plus requests and beautifulsoup4.
 
-__version__ = "v2.0"
+__version__ = "v1.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"

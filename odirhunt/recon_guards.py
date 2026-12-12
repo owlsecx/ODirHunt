@@ -7,7 +7,7 @@ from typing import Dict, List
 from urllib.parse import parse_qs, urlparse
 
 # ═══════════════════════════════════════════════════════════════════════════
-#   v2.0 — SSRF GUARD / SECRET HUNTER / PARAM MINER
+#   SSRF GUARD / SECRET HUNTER / PARAM MINER
 # ═══════════════════════════════════════════════════════════════════════════
 
 _SECRET_PATTERNS = [
